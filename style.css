@@ -1,0 +1,365 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#main {
+    background-color: #d1deee;
+    padding: 5px;
+}
+
+h1 {
+    text-transform: uppercase;
+    text-align: center;
+    margin-top: 35px;
+    font-size: 42px;
+    font-family: Arial, sans-serif;
+}
+
+.card {
+    height: 350px;
+    width: 250px;
+    display: inline-block;
+    margin: 20px 30px;
+    border-radius: 23px;
+    box-shadow: 0 3px 12px gray;
+
+}
+
+.img1 {
+    background-image: url(./shoes.1.avif);
+    background-size: cover;
+    background-position: center;
+    height: 250px;
+    width: 250px;
+    border-radius: 8% 8% 0 0;
+}
+
+.details1 {
+    height: 100px;
+    width: 250px;
+    background-color: #fff;
+    border-radius: 0 0 18px 18px;
+    padding: 5px 7px;
+}
+
+.img2 {
+    background-image: url(./shoes.2.avif);
+    background-size: cover;
+    background-position: center;
+    height: 250px;
+    width: 250px;
+    border-radius: 8% 8% 0 0;
+}
+
+.details2 {
+    height: 100px;
+    width: 250px;
+    background-color: #fff;
+    border-radius: 0 0 18px 18px;
+    padding: 5px 7px;
+}
+
+.img3 {
+    background-image: url(./shoes.3.avif);
+    background-size: cover;
+    background-position: center;
+    height: 250px;
+    width: 250px;
+    border-radius: 8% 8% 0 0;
+}
+
+.details3 {
+    height: 100px;
+    width: 250px;
+    background-color: #fff;
+    border-radius: 0 0 18px 18px;
+    padding: 5px 7px;
+}
+
+.img4 {
+    background-image: url(./shoes.4.avif);
+    background-size: cover;
+    background-position: center;
+    height: 250px;
+    width: 250px;
+    border-radius: 8% 8% 0 0;
+}
+
+.details4 {
+    height: 100px;
+    width: 250px;
+    background-color: #fff;
+    border-radius: 0 0 18px 18px;
+    padding: 5px 7px;
+}
+
+.img5 {
+    background-image: url(./shoes.5.avif);
+    background-size: cover;
+    background-position: center;
+    height: 250px;
+    width: 250px;
+    border-radius: 8% 8% 0 0;
+
+}
+
+.details5 {
+    height: 100px;
+    width: 250px;
+    background-color: #fff;
+    border-radius: 0 0 18px 18px;
+    padding: 5px 7px;
+}
+
+.img6 {
+    background-image: url(./shoes.6.avif);
+    background-size: cover;
+    background-position: center;
+    height: 250px;
+    width: 250px;
+    border-radius: 8% 8% 0 0;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.details6 {
+    height: 100px;
+    width: 250px;
+    background-color: #fff;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    border-radius: 0 0 18px 18px;
+    padding: 5px 7px;
+}
+
+.img7 {
+    background-image: url(./shoes.7.avif);
+    background-size: cover;
+    background-position: center;
+    height: 250px;
+    width: 250px;
+    border-radius: 8% 8% 0 0;
+}
+
+.details7 {
+    height: 100px;
+    width: 250px;
+    background-color: #fff;
+    border-radius: 0 0 18px 18px;
+    padding: 5px 7px;
+}
+
+.img8 {
+    background-image: url(./shoes.8.avif);
+    background-size: cover;
+    background-position: center;
+    height: 250px;
+    width: 250px;
+    border-radius: 8% 8% 0 0;
+}
+
+.details8 {
+    height: 100px;
+    width: 250px;
+    background-color: #fff;
+    border-radius: 0 0 18px 18px;
+    padding: 5px 7px;
+}
+
+.img9 {
+    background-image: url(./shoes.9.avif);
+    background-size: cover;
+    background-position: center;
+    height: 250px;
+    width: 250px;
+    border-radius: 8% 8% 0 0;
+}
+
+.details9 {
+    height: 100px;
+    width: 250px;
+    background-color: #fff;
+    border-radius: 0 0 18px 18px;
+    padding: 5px 7px;
+}
+
+.img10 {
+    background-image: url(./shoes.10.avif);
+    background-size: cover;
+    background-position: center;
+    height: 250px;
+    width: 250px;
+    border-radius: 8% 8% 0 0;
+}
+
+.details10 {
+    height: 100px;
+    width: 250px;
+    background-color: #fff;
+    border-radius: 0 0 18px 18px;
+    padding: 5px 7px;
+}
+
+.img11 {
+    background-image: url(./shoes.11.avif);
+    background-size: cover;
+    background-position: center;
+    height: 250px;
+    width: 250px;
+    border-radius: 8% 8% 0 0;
+}
+
+.details11 {
+    height: 100px;
+    width: 250px;
+    background-color: #fff;
+    border-radius: 0 0 18px 18px;
+    padding: 5px 7px;
+}
+
+.img12 {
+    background-image: url(./shoes.12.avif);
+    background-size: cover;
+    background-position: center;
+    height: 250px;
+    width: 250px;
+    border-radius: 8% 8% 0 0;
+}
+
+.details12 {
+    height: 100px;
+    width: 250px;
+    background-color: #fff;
+    border-radius: 0 0 18px 18px;
+    padding: 5px 7px;
+}
+
+.img13 {
+    background-image: url(./shoes.13.avif);
+    background-size: cover;
+    background-position: center;
+    height: 250px;
+    width: 250px;
+    border-radius: 8% 8% 0 0;
+}
+
+.details13 {
+    height: 100px;
+    width: 250px;
+    background-color: #fff;
+    border-radius: 0 0 18px 18px;
+    padding: 5px 7px;
+}
+
+.img14 {
+    background-image: url(./shoes.14.avif);
+    background-size: cover;
+    background-position: center;
+    height: 250px;
+    width: 250px;
+    border-radius: 8% 8% 0 0;
+}
+
+.details14 {
+    height: 100px;
+    width: 250px;
+    background-color: #fff;
+    border-radius: 0 0 18px 18px;
+    padding: 5px 7px;
+}
+
+.img15 {
+    background-image: url(./shoes.15.avif);
+    background-size: cover;
+    background-position: center;
+    height: 250px;
+    width: 250px;
+    border-radius: 8% 8% 0 0;
+}
+
+.details15 {
+    height: 100px;
+    width: 250px;
+    background-color: #fff;
+    border-radius: 0 0 18px 18px;
+    padding: 5px 7px;
+}
+
+.img16 {
+    background-image: url(./shoes.16.avif);
+    background-size: cover;
+    background-position: center;
+    height: 250px;
+    width: 250px;
+    border-radius: 8% 8% 0 0;
+}
+
+.details16 {
+    height: 100px;
+    width: 250px;
+    background-color: #fff;
+    border-radius: 0 0 18px 18px;
+    padding: 5px 7px;
+}
+
+.img17 {
+    background-image: url(./shoes.17.avif);
+    background-size: cover;
+    background-position: center;
+    height: 250px;
+    width: 250px;
+    border-radius: 8% 8% 0 0;
+}
+
+.details17 {
+    height: 100px;
+    width: 250px;
+    background-color: #fff;
+    border-radius: 0 0 18px 18px;
+    padding: 5px 7px;
+}
+
+.img18 {
+    background-image: url(./shoes.18.avif);
+    background-size: cover;
+    background-position: center;
+    height: 250px;
+    width: 250px;
+    border-radius: 8% 8% 0 0;
+}
+
+.details18 {
+    height: 100px;
+    width: 250px;
+    background-color: #fff;
+    border-radius: 0 0 18px 18px;
+    padding: 5px 7px;
+}
+
+h2 {
+    text-transform: capitalize;
+    font-size: 22px;
+
+}
+
+.price {
+    opacity: 0.3;
+}
+
+button {
+    display: inline-block;
+    margin-left: 70%;
+    font-size: 26px;
+    text-align: center;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0d6efd;
+    color: #fff;
+}
+
+.amount {
+    display: inline-block;
+    margin: 0;
+}
